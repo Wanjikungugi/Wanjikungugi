@@ -5,7 +5,7 @@
 <h3 align="center">Aspiring Software Developer | Business Information Systems Student</h3>
 
 - 🎓 Studying Business Information Systems
-- 💻 Specialized in in software development,Android application development-More to come
+- 💻 Specialized in software development,Android application development-More to come
 - 🌱 Currently learning Docker,Kubernetes,machine learning
 - 👯 Looking forward to dive into AI World
 - 🐛 starting to become bugholic
